@@ -125,7 +125,20 @@ This list is curated for informational purposes. Pricing, free tiers, and compan
 
 ## ⭐ Star History
 
-[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Serverless-Computing-FAAS&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-Serverless-Computing-FAAS&type=date&legend=top-left)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Serverless-Computing-FAAS&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Serverless-Computing-FAAS&type=date&legend=top-left)
+
+---
+
+## Support
+
+If you find this curated list helpful, please consider:
+
+- ⭐ **Starring** this repository
+- 🍴 **Forking** for your own customizations
+- 📢 **Sharing** with your network
+- ☕ **Buying a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007)
+
+Your support keeps this list updated and maintained. Thank you! 🙏
 
 ---
 
