@@ -65,7 +65,7 @@ The **Serverless Computing / FaaS market** is estimated at **$25–30B in 2026**
 
 ## Open-Source GitHub Projects
 
-| Project | ⭐ Stars | Description |
+| Project | ⭐ GitHub_Stars | Description |
 |---|---|---|
 | **[LocalStack](https://github.com/localstack/localstack)** | [![Stars](https://img.shields.io/github/stars/localstack/localstack?style=social&color=white)](https://github.com/localstack/localstack/stargazers) | Essential open-source cloud service emulator allowing developers to run and test AWS Lambda, API Gateway, SQS, DynamoDB, and S3 functions locally offline. |
 | **[Serverless Framework](https://github.com/serverless/serverless)** | [![Stars](https://img.shields.io/github/stars/serverless/serverless?style=social&color=white)](https://github.com/serverless/serverless/stargazers) | Industry-standard open-source CLI and infrastructure-as-code framework for packaging, testing, and deploying serverless applications across cloud providers. |
@@ -88,13 +88,13 @@ The **Serverless Computing / FaaS market** is estimated at **$25–30B in 2026**
 | **[OpenFunction](https://github.com/OpenFunction/OpenFunction)** | [![Stars](https://img.shields.io/github/stars/OpenFunction/OpenFunction?style=social&color=white)](https://github.com/OpenFunction/OpenFunction/stargazers) | CNCF cloud-native open-source FaaS framework unifying synchronous HTTP functions and asynchronous KEDA-driven event functions on Kubernetes. |
 | **[Supabase Edge Runtime](https://github.com/supabase/edge-runtime)** | [![Stars](https://img.shields.io/github/stars/supabase/edge-runtime?style=social&color=white)](https://github.com/supabase/edge-runtime/stargazers) | Open-source Deno-based WebAssembly and JavaScript server designed to host low-latency edge functions alongside self-hosted or cloud backends. |
 
-> **Sorting**: By GitHub stars (descending). Each star badge links to the repo's stargazers page.
+> **Sorting**: By GitHub_Stars (descending). Each Stars_Badge links to the repo's stargazers page.
 
 ---
 
 ### Additional Strong Open-Source Options
 
-| Project | ⭐ Stars | Description |
+| Project | ⭐ GitHub_Stars | Description |
 |---|---|---|
 | **[Temporal](https://github.com/temporalio/temporal)** | [![Stars](https://img.shields.io/github/stars/temporalio/temporal?style=social&color=white)](https://github.com/temporalio/temporal/stargazers) | Durable execution orchestration coordinating long-running, stateful workflows across short-lived serverless functions. |
 | **[Miniflare](https://github.com/cloudflare/miniflare)** | [![Stars](https://img.shields.io/github/stars/cloudflare/miniflare?style=social&color=white)](https://github.com/cloudflare/miniflare/stargazers) | Open-source local simulator and developer toolkit for testing Cloudflare Workers, KV, D1, and Durable Objects offline. |
@@ -119,7 +119,7 @@ The **Serverless Computing / FaaS market** is estimated at **$25–30B in 2026**
 
 ## Disclaimer
 
-This list is curated for informational purposes. Pricing, free tiers, and company valuations change frequently. Always verify details on official vendor pages before making architectural or purchasing decisions. Open-source star counts are approximate as of December 2026.
+This list is curated for informational purposes. Pricing, free tiers, and company valuations change frequently. Always verify details on official vendor pages before making architectural or purchasing decisions. Open-source Stars_Counts are approximate as of December 2026.
 
 ---
 
